@@ -1,0 +1,415 @@
+### ========== AUTHENTICATION ==========
+
+### Auth - Register
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+    "userName": "testuser",
+    "email": "test@example.com",
+    "userPassword": "password123"
+}
+
+### Auth - Register Admin User
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+    "userName": "admin2",
+    "email": "admin2@example.com",
+    "userPassword": "admin123",
+    "role": "ROLE_ADMIN"
+}
+
+### Auth - Login
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "email": "admin2@example.com",
+
+    "userPassword": "admin123"
+}
+
+### Auth - Get Profile (Protected)
+GET http://localhost:3000/auth/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+###  Admin  Users - Get All
+GET http://localhost:3000/admin/users   
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjgsInVzZXJuYW1lIjoiYWRtaW4iLCJyb2xlIjoiUk9MRV9BRE1JTiIsImlhdCI6MTc1NDUyMzIzMywiZXhwIjoxNzU3MTE1MjMzfQ.F-YzI-_u5FIUUZhmfpm8izaA7KloXxXyhq-GsWThw7k
+
+###  Admin  Users - Get by ID
+GET http://localhost:3000/admin/users/6
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjgsInVzZXJuYW1lIjoiYWRtaW4iLCJyb2xlIjoiUk9MRV9BRE1JTiIsImlhdCI6MTc1NDUyMzIzMywiZXhwIjoxNzU3MTE1MjMzfQ.F-YzI-_u5FIUUZhmfpm8izaA7KloXxXyhq-GsWThw7k
+
+###  Admin  Users - Update
+POST http://localhost:3000/admin/users/6
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjgsInVzZXJuYW1lIjoiYWRtaW4iLCJyb2xlIjoiUk9MRV9BRE1JTiIsImlhdCI6MTc1NDUyMzIzMywiZXhwIjoxNzU3MTE1MjMzfQ.F-YzI-_u5FIUUZhmfpm8izaA7KloXxXyhq-GsWThw7k
+
+{
+    "userName": "Updated",
+    "email": "updated@example.com",
+    "userPassword": "updatedpassword123"
+}
+
+###  Admin  Users - Delete
+DELETE http://localhost:3000/admin/users/6
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjgsInVzZXJuYW1lIjoiYWRtaW4iLCJyb2xlIjoiUk9MRV9BRE1JTiIsImlhdCI6MTc1NDUyMzIzMywiZXhwIjoxNzU3MTE1MjMzfQ.F-YzI-_u5FIUUZhmfpm8izaA7KloXxXyhq-GsWThw7k
+
+
+
+### ========== USERS ==========
+
+### Users - Get All
+GET http://localhost:3000/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+### Users - Get by ID
+GET http://localhost:3000/users/6
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+### Users - Update Profile
+POST  http://localhost:3000/users/6
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+{
+    "firstName": "Updated",
+    "lastName": "Name",
+    "email": "updated@example.com"
+}
+
+### Users - Delete
+DELETE http://localhost:3000/users/6
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+### ========== CATEGORIES ==========
+
+### Categories - Get All
+GET http://localhost:3000/categories
+
+### Categories - Get by ID
+GET http://localhost:3000/categories/b066585e-ca9a-4e00-9b6b-006fa9b1f9c2
+
+### Categories - Create (Admin only) - JSON sans image
+POST http://localhost:3000/categories
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiYWRtaW4yIiwicm9sZSI6IlJPTEVfQURNSU4iLCJpYXQiOjE3NTUxOTg1OTYsImV4cCI6MTc1Nzc5MDU5Nn0.Qb0GSk2LfyHJUKJNYAjTtFKGe6aOHgso6xz7hxZTWDY
+
+{
+    "name": "Nouvelle Catégorie",
+    "description": "Description de la nouvelle catégorie"
+}
+
+### Categories - Create avec upload d'image (Admin only) - Multipart
+POST http://localhost:3000/categories
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiYWRtaW4yIiwicm9sZSI6IlJPTEVfQURNSU4iLCJpYXQiOjE3NTUxOTg1OTYsImV4cCI6MTc1Nzc5MDU5Nn0.Qb0GSk2LfyHJUKJNYAjTtFKGe6aOHgso6xz7hxZTWDY
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="name"
+
+Catégorie avec Image
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="description"
+
+Cette catégorie inclut une image uploadée
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="image"; filename="category.jpg"
+Content-Type: image/jpeg
+
+< ./path/to/your/image.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+### Categories - Create avec upload d'image (curl equivalent)
+# curl -X POST http://localhost:3000/categories \
+#   -H "Authorization: Bearer YOUR_ADMIN_TOKEN" \
+#   -F "name=Catégorie Test" \
+#   -F "description=Description de test" \
+#   -F "image=@path/to/image.jpg"
+
+### Categories - Update (Admin only) - JSON sans image
+PATCH http://localhost:3000/categories/2b624d92-8845-4088-ae5d-2890f0ccfff6
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiYWRtaW4yIiwicm9sZSI6IlJPTEVfQURNSU4iLCJpYXQiOjE3NTUxOTg1OTYsImV4cCI6MTc1Nzc5MDU5Nn0.Qb0GSk2LfyHJUKJNYAjTtFKGe6aOHgso6xz7hxZTWDY
+
+{
+    "name": "Catégorie Mise à Jour",
+    "description": "Description mise à jour sans nouvelle image"
+}
+
+### Categories - Update avec upload d'image (Admin only) - Multipart
+PATCH http://localhost:3000/categories/2b624d92-8845-4088-ae5d-2890f0ccfff6
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiYWRtaW4yIiwicm9sZSI6IlJPTEVfQURNSU4iLCJpYXQiOjE3NTUxOTg1OTYsImV4cCI6MTc1Nzc5MDU5Nn0.Qb0GSk2LfyHJUKJNYAjTtFKGe6aOHgso6xz7hxZTWDY
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="name"
+
+Catégorie avec Nouvelle Image
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="description"
+
+Cette catégorie a été mise à jour avec une nouvelle image
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="image"; filename="updated-category.jpg"
+Content-Type: image/jpeg
+
+< ./path/to/your/updated-image.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+### Categories - Update partiel (Admin only) - Nom seulement
+PATCH http://localhost:3000/categories/2b624d92-8845-4088-ae5d-2890f0ccfff6
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiYWRtaW4yIiwicm9sZSI6IlJPTEVfQURNSU4iLCJpYXQiOjE3NTUxOTg1OTYsImV4cCI6MTc1Nzc5MDU5Nn0.Qb0GSk2LfyHJUKJNYAjTtFKGe6aOHgso6xz7hxZTWDY
+
+{
+    "name": "Nouveau Nom Seulement"
+}
+
+### Categories - Update avec curl equivalent
+# curl -X PATCH http://localhost:3000/categories/CATEGORY_ID \
+#   -H "Authorization: Bearer YOUR_ADMIN_TOKEN" \
+#   -F "name=Catégorie Modifiée" \
+#   -F "description=Description modifiée" \
+#   -F "image=@path/to/new-image.jpg"
+
+
+
+
+
+### Categories - Delete (Admin only)
+DELETE http://localhost:3000/categories/51bc3667-0de9-4d54-afeb-07382cc9fced
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiYWRtaW4yIiwicm9sZSI6IlJPTEVfQURNSU4iLCJpYXQiOjE3NTUxOTg1OTYsImV4cCI6MTc1Nzc5MDU5Nn0.Qb0GSk2LfyHJUKJNYAjTtFKGe6aOHgso6xz7hxZTWDY
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### ========== PHONES ==========
+
+### Phones - Get All
+GET http://localhost:3000/phones
+
+### Phones - Get by ID
+GET http://localhost:3000/phones/78867d7a-7f59-40da-9645-29b4094df545
+
+### Phones - Get by Brand
+GET http://localhost:3000/phones/brand/apple
+
+### Phones - Create (Admin only)
+POST http://localhost:3000/phones
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+{
+    "name": "iPhone 11",
+    "brand": "Apple",
+    "category": "f5ebe041-f561-45c5-a6a8-e457699cab19",
+    "price": 299,
+    "originalPrice": 349,
+    "image": "/images/phones/iphone-15-pro.svg",
+    "images": [
+        "/images/phones/iphone-15-pro-1.jpg",
+        "/images/phones/iphone-15-pro-2.jpg"
+    ],
+    "description": "The most advanced iPhone yet with titanium design and A17 Pro chip.",
+    "specifications": {
+        "screen": "6.1-inch Super Retina XDR",
+        "storage": "128GB",
+        "ram": "8GB",
+        "camera": "48MP Main + 12MP Ultra Wide + 12MP Telephoto",
+        "battery": "3274mAh",
+        "os": "iOS 17"
+    },
+    "features": [
+        "A17 Pro chip",
+        "Titanium design",
+        "Action Button",
+        "USB-C",
+        "Face ID"
+    ],
+    "colors": [
+        { "name": "Natural Titanium", "stock": 25 },
+        { "name": "Blue Titanium", "stock": 20 }
+    ],
+    "stockQuantity": 45,
+    "rating": 4.8,
+    "reviews": 150,
+    "isFeatured": true
+}
+
+### Phones - Update (Admin only)
+PUT http://localhost:3000/phones/cff8042c-a106-43ea-b086-39ec6e301a6d
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+{
+    "name": "Updated Phone",
+    "price": 899,
+    "description": "Updated description"
+}
+
+### Phones - Delete (Admin only)
+DELETE http://localhost:3000/phones/cff8042c-a106-43ea-b086-39ec6e301a6d
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+### ========== CART ==========
+
+### Cart - Get User Cart
+GET http://localhost:3000/cart
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+### Cart - Add Item
+POST http://localhost:3000/cart/add
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+{
+    "phoneId": "78867d7a-7f59-40da-9645-29b4094df545",
+    "quantity": 2,
+    "selectedColor": "Natural Titanium"
+}
+
+### Cart - Update Item
+PUT http://localhost:3000/cart/update/78867d7a-7f59-40da-9645-29b4094df545
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+{
+    "quantity": 3
+}
+
+### Cart - Remove Item
+DELETE http://localhost:3000/cart/remove/6ba7f85f-dfd0-4f4a-9c4b-08c8cd59ae05
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+### Cart - Clear Cart
+DELETE http://localhost:3000/cart/clear
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+### ========== ORDERS ==========
+
+### Orders - Get User Orders
+GET http://localhost:3000/orders
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+### Orders - Get All Orders (Admin only)
+GET http://localhost:3000/orders/all
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+### Orders - Get Order by ID
+GET http://localhost:3000/orders/ORDER_ID_HERE
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+### Orders - Create Order
+POST http://localhost:3000/orders
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+{
+    "billingAddress": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "email": "john.doe@example.com",
+        "phone": "+1234567890",
+        "address": "123 Main St",
+        "city": "New York",
+        "postalCode": "10001",
+        "country": "USA"
+    },
+    "paymentMethod": {
+        "id": "pm_1234567890",
+        "type": "card",
+        "name": "Visa ending in 4242",
+        "icon": "/images/payment/visa.png"
+    },
+    "shipping": 10.00,
+    "tax": 25.50,
+    "transactionId": "txn_1234567890"
+}
+
+### Orders - Update Order Status (Admin only)
+PUT http://localhost:3000/orders/ORDER_ID_HERE/status
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+{
+    "status": "shipped"
+}
+
+### Orders - Calculate Shipping
+POST http://localhost:3000/orders/calculate-shipping
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+{
+    "address": {
+        "city": "New York",
+        "country": "USA",
+        "postalCode": "10001"
+    }
+}
+
+### Orders - Calculate Tax
+POST http://localhost:3000/orders/calculate-tax
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+{
+    "subtotal": 999.99,
+    "address": {
+        "city": "New York",
+        "country": "USA"
+    }
+}
+
+### ========== SEEDING ==========
+
+### Seed Database (Development only)
+POST http://localhost:3000/seed
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE
+
+### ========== HEALTH CHECK ==========
+
+### Health Check
+GET http://localhost:3000/
+
+### ========== NOTES ==========
+# Replace eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjYsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NTQ1MDU5MzcsImV4cCI6MTc1NzA5NzkzN30.-NqB4SxkRF5l1hd_moMkM5esOlVe_OW-OBknyXTCtXE with actual JWT token from login response
+# Replace 6, f5ebe041-f561-45c5-a6a8-e457699cab19, cff8042c-a106-43ea-b086-39ec6e301a6d, etc. with actual IDs
+# Admin endpoints require admin role
+# Some endpoints are protected and require authentication
+
+
+
+
+
+
+

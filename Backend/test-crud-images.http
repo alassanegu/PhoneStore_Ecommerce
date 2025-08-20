@@ -1,0 +1,196 @@
+### ========== TESTS CRUD AVEC GESTION D'IMAGES ==========
+
+### Variables
+@baseUrl = http://localhost:3000
+@adminToken = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiYWRtaW4yIiwicm9sZSI6IlJPTEVfQURNSU4iLCJpYXQiOjE3NTUyMTU1MDYsImV4cCI6MTc1NzgwNzUwNn0.pc9P3vcqjfX9xvfy4vbj7Jm0kVHr-8_AtY6ea60EJuc
+
+### ========== USERS CRUD AVEC IMAGES ==========
+
+### Users - Create avec avatar
+POST {{baseUrl}}/users/createUser
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiYWRtaW4yIiwicm9sZSI6IlJPTEVfQURNSU4iLCJpYXQiOjE3NTUxOTg1OTYsImV4cCI6MTc1Nzc5MDU5Nn0.Qb0GSk2LfyHJUKJNYAjTtFKGe6aOHgso6xz7hxZTWDY
+
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="userName"
+
+test_user_avatar
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="email"
+
+test_avatar@example.com
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="userPassword"
+
+password123
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="firstName"
+
+Test
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="lastName"
+
+User
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="avatar"; filename="avatar.jpg"
+Content-Type: image/jpeg
+
+< ./public/images/users/user-avatar-sample.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+### Users - Update avec nouvel avatar
+PATCH {{baseUrl}}/users/update/USER_ID_HERE
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="firstName"
+
+Updated Test
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="avatar"; filename="new_avatar.jpg"
+Content-Type: image/jpeg
+
+< ./public/images/users/user-avatar-sample.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+### Users - Get avatar image
+GET {{baseUrl}}/users/images/user-avatar-sample.jpg
+
+### ========== PHONES CRUD AVEC IMAGES ==========
+
+### Phones - Create avec images multiples
+POST {{baseUrl}}/phones
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+Authorization: Bearer {{adminToken}}
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="name"
+
+iPhone Test avec Images
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="brand"
+
+Apple
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="categoryId"
+
+1
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="price"
+
+999.99
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="description"
+
+Téléphone de test avec gestion d'images
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="specifications"
+
+{"screen":"6.1 inch","storage":"128GB","ram":"6GB","camera":"12MP","battery":"3000mAh","os":"iOS 17"}
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="features"
+
+["Face ID","Wireless Charging","Water Resistant"]
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="colors"
+
+[{"name":"Noir","code":"#000000","stockQuantity":10}]
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="stockQuantity"
+
+10
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="rating"
+
+4.5
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="reviews"
+
+100
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="images"; filename="phone1.jpg"
+Content-Type: image/jpeg
+
+< ./public/images/phones/bf0441a7-7710-4912-b756-5ae1d0f4e74b.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="images"; filename="phone2.jpg"
+Content-Type: image/jpeg
+
+< ./public/images/phones/e7eff463-6988-4872-a548-01bb2e162fba.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+### Phones - Update avec nouvelles images
+PUT {{baseUrl}}/phones/PHONE_ID_HERE
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+Authorization: Bearer {{adminToken}}
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="name"
+
+iPhone Updated avec Nouvelles Images
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="price"
+
+1099.99
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="images"; filename="new_phone1.jpg"
+Content-Type: image/jpeg
+
+< ./public/images/phones/bf0441a7-7710-4912-b756-5ae1d0f4e74b.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+### Phones - Get phone image
+GET {{baseUrl}}/phones/images/bf0441a7-7710-4912-b756-5ae1d0f4e74b.jpg
+
+### Phones - Delete (supprime automatiquement les images)
+DELETE {{baseUrl}}/phones/PHONE_ID_HERE
+Authorization: Bearer {{adminToken}}
+
+### ========== TESTS DE VALIDATION ==========
+
+### Test - Upload fichier trop volumineux (devrait échouer)
+POST {{baseUrl}}/users/createUser
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="userName"
+
+test_large_file
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="email"
+
+test_large@example.com
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="userPassword"
+
+password123
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="avatar"; filename="large_file.txt"
+Content-Type: text/plain
+
+Ceci est un fichier texte qui ne devrait pas être accepté comme avatar
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+### Test - Image inexistante (devrait retourner 404)
+GET {{baseUrl}}/users/images/inexistant.jpg
+
+### ========== TESTS FONCTIONNELS ==========
+
+### Users - Get all users (pour voir les avatars)
+GET {{baseUrl}}/users
+
+### Phones - Get all phones (pour voir les images)
+GET {{baseUrl}}/phones
+
+### Categories - Get all categories (pour comparaison)
+GET {{baseUrl}}/categories
+
+### ========== NOTES ==========
+# 
+# 1. Remplacez USER_ID_HERE et PHONE_ID_HERE par des IDs réels
+# 2. Assurez-vous que les fichiers d'images existent dans les dossiers public/images/
+# 3. Le token admin doit être valide pour les opérations sur les phones
+# 4. Les images sont automatiquement supprimées lors de la suppression des entités
+# 5. Les anciennes images sont remplacées lors des mises à jour
+#
