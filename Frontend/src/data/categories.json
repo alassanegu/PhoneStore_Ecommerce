@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "iPhone",
+    "image": "https://images.pexels.com/photos/788946/pexels-photo-788946.jpeg?auto=compress&cs=tinysrgb&w=300",
+    "description": "Découvrez la gamme complète des iPhone d'Apple",
+    "productCount": 5
+  },
+  {
+    "id": "2",
+    "name": "Samsung",
+    "image": "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&cs=tinysrgb&w=300",
+    "description": "Explorez les smartphones Samsung Galaxy",
+    "productCount": 4
+  },
+  {
+    "id": "3",
+    "name": "Tecno",
+    "image": "https://images.pexels.com/photos/1786433/pexels-photo-1786433.jpeg?auto=compress&cs=tinysrgb&w=300",
+    "description": "Découvrez les téléphones Tecno abordables et performants",
+    "productCount": 3
+  },
+  {
+    "id": "4",
+    "name": "Accessoires",
+    "image": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg?auto=compress&cs=tinysrgb&w=300",
+    "description": "Tous les accessoires pour votre smartphone",
+    "productCount": 8
+  }
+]

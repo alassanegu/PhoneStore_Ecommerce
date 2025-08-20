@@ -1,0 +1,264 @@
+[
+  {
+    "id": "1",
+    "name": "iPhone 15 Pro Max",
+    "brand": "Apple",
+    "category": "iPhone",
+    "price": 1199,
+    "originalPrice": 1299,
+    "image": "https://images.pexels.com/photos/788946/pexels-photo-788946.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "images": [
+      "https://images.pexels.com/photos/788946/pexels-photo-788946.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "https://images.pexels.com/photos/1275229/pexels-photo-1275229.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "https://images.pexels.com/photos/1619654/pexels-photo-1619654.jpeg?auto=compress&cs=tinysrgb&w=500"
+    ],
+    "description": "Le smartphone le plus avancé d'Apple avec processeur A17 Pro et caméras professionnelles.",
+    "specifications": {
+      "screen": "6.7\" Super Retina XDR OLED",
+      "storage": "256GB",
+      "ram": "8GB",
+      "camera": "48MP Principal + 12MP Ultra Grand Angle + 12MP Téléobjectif",
+      "battery": "4441 mAh",
+      "os": "iOS 17"
+    },
+    "features": ["5G", "Face ID", "Wireless Charging", "Water Resistant", "MagSafe"],
+    "colors": [
+      {
+        "name": "Titane Naturel",
+        "code": "#9E9E9E",
+        "stockQuantity": 15
+      },
+      {
+        "name": "Titane Bleu",
+        "code": "#0A2342",
+        "stockQuantity": 12
+      },
+      {
+        "name": "Titane Blanc",
+        "code": "#F5F5F5",
+        "stockQuantity": 18
+      },
+      {
+        "name": "Titane Noir",
+        "code": "#212121",
+        "stockQuantity": 0
+      }
+    ],
+    "stockQuantity": 45,
+    "rating": 4.8,
+    "reviews": 234,
+    "isFeatured": true
+  },
+  {
+    "id": "2",
+    "name": "Samsung Galaxy S24 Ultra",
+    "brand": "Samsung",
+    "category": "Samsung",
+    "price": 1099,
+    "image": "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "images": [
+      "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=500"
+    ],
+    "description": "Smartphone Android premium avec S Pen intégré et caméras haute résolution.",
+    "specifications": {
+      "screen": "6.8\" Dynamic AMOLED 2X",
+      "storage": "512GB",
+      "ram": "12GB",
+      "camera": "200MP Principal + 50MP Périscope + 10MP Téléobjectif + 12MP Ultra Grand Angle",
+      "battery": "5000 mAh",
+      "os": "Android 14"
+    },
+    "features": ["5G", "S Pen", "Wireless Charging", "Water Resistant", "DeX Mode"],
+    "colors": [
+      {
+        "name": "Titanium Black",
+        "code": "#2D2926",
+        "stockQuantity": 10
+      },
+      {
+        "name": "Titanium Gray",
+        "code": "#808080",
+        "stockQuantity": 12
+      },
+      {
+        "name": "Titanium Violet",
+        "code": "#8A2BE2",
+        "stockQuantity": 10
+      }
+    ],
+    "stockQuantity": 32,
+    "rating": 4.7,
+    "reviews": 189,
+    "isFeatured": true
+  },
+  {
+    "id": "3",
+    "name": "Tecno Phantom V Fold",
+    "brand": "Tecno",
+    "category": "Tecno",
+    "price": 899,
+    "image": "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "images": [
+      "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=500"
+    ],
+    "description": "Premier smartphone pliable de Tecno avec écran flexible et design innovant.",
+    "specifications": {
+      "screen": "7.85\" LTPO AMOLED Pliable",
+      "storage": "256GB",
+      "ram": "12GB",
+      "camera": "50MP Principal + 50MP Portrait + 13MP Ultra Grand Angle",
+      "battery": "5000 mAh",
+      "os": "Android 13"
+    },
+    "features": ["5G", "Écran Pliable", "Charge Rapide 45W", "Dual SIM"],
+    "colors": [
+      {
+        "name": "Noir",
+        "code": "#000000",
+        "stockQuantity": 12
+      },
+      {
+        "name": "Bleu",
+        "code": "#1E3A8A",
+        "stockQuantity": 0
+      }
+    ],
+    "stockQuantity": 12,
+    "rating": 4.4,
+    "reviews": 67,
+    "isFeatured": false
+  },
+  {
+    "id": "4",
+    "name": "iPhone 14",
+    "brand": "Apple",
+    "category": "iPhone",
+    "price": 799,
+    "originalPrice": 899,
+    "image": "https://images.pexels.com/photos/1275229/pexels-photo-1275229.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "images": [
+      "https://images.pexels.com/photos/1275229/pexels-photo-1275229.jpeg?auto=compress&cs=tinysrgb&w=500"
+    ],
+    "description": "iPhone 14 avec puce A15 Bionic et système de caméra avancé.",
+    "specifications": {
+      "screen": "6.1\" Super Retina XDR",
+      "storage": "128GB",
+      "ram": "6GB",
+      "camera": "12MP Principal + 12MP Ultra Grand Angle",
+      "battery": "3279 mAh",
+      "os": "iOS 17"
+    },
+    "features": ["5G", "Face ID", "Wireless Charging", "Water Resistant"],
+    "colors": [
+      {
+        "name": "Bleu",
+        "code": "#0000FF",
+        "stockQuantity": 8
+      },
+      {
+        "name": "Minuit",
+        "code": "#1F1F1F",
+        "stockQuantity": 6
+      },
+      {
+        "name": "Mauve",
+        "code": "#800080",
+        "stockQuantity": 7
+      },
+      {
+        "name": "Starlight",
+        "code": "#F8F9EC",
+        "stockQuantity": 7
+      },
+      {
+        "name": "(PRODUCT)RED",
+        "code": "#FF0000",
+        "stockQuantity": 0
+      }
+    ],
+    "stockQuantity": 28,
+    "rating": 4.6,
+    "reviews": 456,
+    "isFeatured": true
+  },
+  {
+    "id": "5",
+    "name": "Samsung Galaxy A54",
+    "brand": "Samsung",
+    "category": "Samsung",
+    "price": 449,
+    "image": "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "images": [
+      "https://images.pexels.com/photos/4666748/pexels-photo-4666748.jpeg?auto=compress&cs=tinysrgb&w=500"
+    ],
+    "description": "Smartphone milieu de gamme avec excellent rapport qualité-prix.",
+    "specifications": {
+      "screen": "6.4\" Super AMOLED",
+      "storage": "128GB",
+      "ram": "6GB",
+      "camera": "50MP Principal + 12MP Ultra Grand Angle + 5MP Macro",
+      "battery": "5000 mAh",
+      "os": "Android 13"
+    },
+    "features": ["5G", "Fingerprint", "Fast Charging", "Expandable Storage"],
+    "colors": [
+      {
+        "name": "Awesome Graphite",
+        "code": "#333333",
+        "stockQuantity": 8
+      },
+      {
+        "name": "Awesome Lime",
+        "code": "#C0FF00",
+        "stockQuantity": 7
+      },
+      {
+        "name": "Awesome Violet",
+        "code": "#7F00FF",
+        "stockQuantity": 0
+      }
+    ],
+    "stockQuantity": 15,
+    "rating": 4.3,
+    "reviews": 234,
+    "isFeatured": false
+  },
+  {
+    "id": "6",
+    "name": "Tecno Camon 20 Pro",
+    "brand": "Tecno",
+    "category": "Tecno",
+    "price": 329,
+    "image": "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "images": [
+      "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&cs=tinysrgb&w=500"
+    ],
+    "description": "Smartphone Tecno axé sur la photographie avec capteur haute résolution.",
+    "specifications": {
+      "screen": "6.67\" AMOLED Curved",
+      "storage": "256GB",
+      "ram": "8GB",
+      "camera": "64MP Principal + 2MP Portrait + 0.08MP AI Lens",
+      "battery": "5000 mAh",
+      "os": "Android 13"
+    },
+    "features": ["4G", "In-Display Fingerprint", "Fast Charging 33W", "Dual SIM"],
+    "colors": [
+      {
+        "name": "Serenity Blue",
+        "code": "#4682B4",
+        "stockQuantity": 5
+      },
+      {
+        "name": "Predawn Black",
+        "code": "#0D0D0D",
+        "stockQuantity": 3
+      }
+    ],
+    "stockQuantity": 8,
+    "rating": 4.2,
+    "reviews": 89,
+    "isFeatured": false
+  }
+]

@@ -1,0 +1,51 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="phoneGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8fafc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e2e8f0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="200" fill="url(#bgGradient)"/>
+  
+  <!-- Phone 1 -->
+  <g transform="translate(50, 30)">
+    <rect x="0" y="0" width="60" height="100" rx="8" ry="8" fill="url(#phoneGradient)" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="5" y="10" width="50" height="70" rx="4" ry="4" fill="#1e293b"/>
+    <circle cx="30" cy="90" r="3" fill="#64748b"/>
+  </g>
+  
+  <!-- Phone 2 -->
+  <g transform="translate(120, 20)">
+    <rect x="0" y="0" width="65" height="110" rx="10" ry="10" fill="url(#phoneGradient)" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="5" y="15" width="55" height="80" rx="5" ry="5" fill="#1e293b"/>
+    <rect x="25" y="5" width="15" height="3" rx="1.5" ry="1.5" fill="#64748b"/>
+    <circle cx="32.5" cy="105" r="4" fill="#64748b"/>
+  </g>
+  
+  <!-- Phone 3 -->
+  <g transform="translate(190, 35)">
+    <rect x="0" y="0" width="55" height="95" rx="7" ry="7" fill="url(#phoneGradient)" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="4" y="8" width="47" height="65" rx="3" ry="3" fill="#1e293b"/>
+    <circle cx="27.5" cy="85" r="2.5" fill="#64748b"/>
+  </g>
+  
+  <!-- Wireless signals -->
+  <g transform="translate(80, 50)">
+    <path d="M0 20 Q10 10 20 20" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.7"/>
+    <path d="M5 20 Q10 15 15 20" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9"/>
+  </g>
+  
+  <g transform="translate(150, 40)">
+    <path d="M0 20 Q10 10 20 20" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.6"/>
+    <path d="M5 20 Q10 15 15 20" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.8"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="150" y="180" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="bold">Smartphones</text>
+</svg>

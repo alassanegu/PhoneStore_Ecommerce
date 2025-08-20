@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="150" viewBox="0 0 200 150">
+  <rect width="200" height="150" rx="15" ry="15" fill="#3a3a3a" stroke="#555" stroke-width="2"/>
+  <rect x="15" y="15" width="170" height="120" rx="8" ry="8" fill="#000"/>
+  <circle cx="100" cy="142" r="5" fill="#555"/>
+  <text x="100" y="80" text-anchor="middle" fill="white" font-family="Arial" font-size="14">Tablet</text>
+  <rect x="30" y="30" width="140" height="90" rx="5" ry="5" fill="#111" stroke="#333" stroke-width="1"/>
+</svg>
